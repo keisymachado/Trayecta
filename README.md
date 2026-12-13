@@ -28,20 +28,28 @@ que la propia Universidad publica. Con eso:
 | Piloto | Ingeniería de Sistemas, Tecnología en Desarrollo de Software y Psicología (Medellín): competencias, perfiles oficiales y 780 estudiantes sintéticos. Psicología se agregó para probar que el modelo funciona en una carrera que no es de tecnología |
 | Articulación | Coincidencias entre los dos planes del piloto |
 
-## Estructura
+## Estructura: qué hay en cada carpeta
 
 ```
-data/
-  fuentes/planes_pdf/   PDF oficiales, por facultad y nivel
-  catalogo/             programas.csv, plan_estudios.csv, calidad_extraccion.csv
-  piloto/               competencias, perfiles, oportunidades y equivalencias
-  sinteticos/           estudiantes.csv, historial.csv (inventados)
-datos_python/           extracción de los PDF y generador de estudiantes
-backend/                API en Java + Spring Boot; también sirve el frontend
-frontend/               interfaz web (HTML, CSS, JavaScript y Chart.js)
-  css/  js/  vendor/
-docs/                   diccionario de datos, informe de calidad, guía de Power BI
+trayecta/
+├── data/                      TODOS LOS DATOS (entrada y salida)
+│   ├── fuentes/planes_pdf/    Fuente original: los PDF oficiales de cada programa, por facultad y nivel
+│   ├── catalogo/              Lo extraído de los PDF: programas, 2.037 materias y su revisión de calidad
+│   ├── piloto/                Propuesta del piloto: competencias, perfiles, electivas/cursos y qué enseña cada materia
+│   ├── sinteticos/            Los 780 estudiantes simulados y su historial de notas
+│   └── powerbi/               Las tablas listas para el tablero (modelo estrella: dim_ y hecho_)
+├── datos_python/              PROCESAMIENTO DE DATOS (Python)
+│   ├── extraer_planes.py      Lee los PDF y crea data/catalogo/
+│   ├── generar_estudiantes.py Simula los estudiantes y crea data/sinteticos/
+│   ├── preparar_powerbi.py    Calcula dominio, afinidad y recomendaciones y crea data/powerbi/
+│   └── pruebas/               Pruebas que revisan que los datos estén bien
+├── backend/                   APLICACIÓN: API en Java + Spring Boot (también sirve la web)
+├── frontend/                  APLICACIÓN: la web del estudiante (HTML, CSS, JavaScript y Chart.js)
+├── powerbi/                   TABLERO para el equipo de análisis (.pbix y su tema de colores)
+└── Dockerfile                 Cómo se despliega la app en la nube (Render)
 ```
+
+**Flujo:** PDF oficiales → `datos_python` → `data` → app web (estudiante) y Power BI (equipo de análisis).
 
 ## Cómo correrlo
 
@@ -107,4 +115,3 @@ La lógica vive en `backend/src/main/java/com/keisymachado/trayecta/motor/MotorC
 - Para usar datos reales basta con reemplazar `data/sinteticos/` por una exportación
   anonimizada del sistema académico con las mismas columnas.
 
-Más detalle en `docs/diccionario_datos.md` y `docs/informe_calidad_extraccion.md`.
