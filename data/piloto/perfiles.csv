@@ -1,0 +1,14 @@
+perfil_id,programa_id,nombre,descripcion_oficial
+IS-DEV,ingenieria-de-sistemas-presencial-medellin,Desarrollador de software,Persona capaz de asumir el rol de programador y elaborar sistemas tecnológicos e implementarlos
+IS-DAT,ingenieria-de-sistemas-presencial-medellin,Analista de datos,Transforma datos en información útil para brindar soluciones y estrategias
+IS-ARQ,ingenieria-de-sistemas-presencial-medellin,Arquitecto de software,Define soluciones de infraestructura diseño tecnologías plataformas y normas de proyectos de TI
+IS-LID,ingenieria-de-sistemas-presencial-medellin,Líder de proyectos TI,Garantiza el alcance de los objetivos a partir de la gestión y coordinación de proyectos
+IS-CON,ingenieria-de-sistemas-presencial-medellin,Consultor en TI,Asesora proyectos y productos para generar valor y optimizar el rendimiento con tecnología
+TDS-REQ,tecnologia-en-desarrollo-de-software-presencial-medellin,Analista de requerimientos de software,Perfil ocupacional publicado en el plan de la Tecnología en Desarrollo de Software
+TDS-WEB,tecnologia-en-desarrollo-de-software-presencial-medellin,Desarrollador de aplicativos web y móviles,Perfil ocupacional publicado en el plan de la Tecnología en Desarrollo de Software
+TDS-QA,tecnologia-en-desarrollo-de-software-presencial-medellin,Analista de pruebas de software,Perfil ocupacional publicado en el plan de la Tecnología en Desarrollo de Software
+PS-CLI,psicologia-presencial-medellin,Psicólogo clínico y de la salud,"Campo clínico y de la salud: evaluación, diagnóstico e intervención en salud mental (perfil ocupacional del folleto)"
+PS-COM,psicologia-presencial-medellin,Psicólogo social comunitario,Campo comunitario: intervención psicosocial y programas de prevención y promoción (perfil ocupacional del folleto)
+PS-ORG,psicologia-presencial-medellin,Psicólogo organizacional,Campo organizacional: intervención en instituciones públicas o privadas (perfil ocupacional del folleto)
+PS-EDU,psicologia-presencial-medellin,Psicólogo educativo,Campo educativo: orientación y apoyo en desarrollo humano (perfil ocupacional del folleto)
+PS-JUR,psicologia-presencial-medellin,Psicólogo jurídico,Campo jurídico: intervención en problemáticas en contextos legales (perfil ocupacional del folleto)

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trayecta</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="cabecera">
+    <div class="cabecera__fila">
+        <button class="marca" data-ir="inicio">trayecta<span>.</span></button>
+        <div class="usuario">
+            <span class="usuario__nombre" id="u-nombre"></span>
+            <span class="avatar" id="u-avatar" aria-hidden="true"></span>
+        </div>
+    </div>
+    <nav class="pestanas" aria-label="Secciones">
+        <button class="pestana activa" data-vista="inicio">Mi inicio</button>
+        <button class="pestana" data-vista="camino">Mi camino</button>
+        <button class="pestana" data-vista="ysi">¿Y si…?</button>
+        <button class="pestana" data-vista="articulacion" id="pestana-articulacion" hidden>Paso a Ingeniería</button>
+        <button class="pestana" data-vista="explorar">Explorar</button>
+    </nav>
+</header>
+
+<div class="demo">
+    <p><span class="demo__tag">Demo</span>Estudiantes inventados. En la versión real cada quien entra con su usuario.</p>
+    <div class="demo__filtros">
+        <label>Programa
+            <select id="sel-programa">
+                <option value="ingenieria-de-sistemas-presencial-medellin">Ingeniería de Sistemas</option>
+                <option value="tecnologia-en-desarrollo-de-software-presencial-medellin">Tecnología en Desarrollo de Software</option>
+                <option value="psicologia-presencial-medellin">Psicología</option>
+            </select>
+        </label>
+        <label>Semestre <select id="sel-semestre"></select></label>
+        <label>Estudiante <select id="sel-estudiante"></select></label>
+    </div>
+</div>
+
+<main>
+    <!-- ============ MI INICIO ============ -->
+    <section id="vista-inicio" class="vista">
+        <div class="portada">
+            <div class="portada__cuerpo">
+                <div>
+                    <p class="sobrelinea" id="i-contexto"></p>
+                    <h1 id="i-saludo">Hola</h1>
+                </div>
+                <div class="portada__meta">
+                    <p class="sobre">Tu meta</p>
+                    <h2 id="i-meta"></h2>
+                    <p id="i-meta-texto"></p>
+                    <button class="boton" data-ir="camino">Ver mi camino</button>
+                </div>
+            </div>
+            <svg class="recorrido" id="i-recorrido" viewBox="0 0 1000 112" role="img" aria-label="Semestres del programa"></svg>
+        </div>
+
+        <p class="aviso" id="aviso" hidden></p>
+
+        <section class="bloque">
+            <h2>Cómo vas</h2>
+            <div class="cifras">
+                <div class="cifra cifra--avance">
+                    <span class="cifra__etiqueta">Avance del plan</span>
+                    <strong class="cifra__valor" id="k-avance"></strong>
+                    <div class="progreso"><div id="k-avance-barra"></div></div>
+                    <span class="cifra__detalle" id="k-avance-detalle"></span>
+                </div>
+                <div class="cifra">
+                    <span class="cifra__etiqueta">Promedio</span>
+                    <strong class="cifra__valor" id="k-promedio"></strong>
+                    <span class="cifra__detalle" id="k-promedio-detalle"></span>
+                </div>
+                <div class="cifra">
+                    <span class="cifra__etiqueta">Créditos por cursar</span>
+                    <strong class="cifra__valor" id="k-pendientes"></strong>
+                    <span class="cifra__detalle" id="k-pendientes-detalle"></span>
+                </div>
+                <div class="cifra">
+                    <span class="cifra__etiqueta">Cursos y certificaciones</span>
+                    <strong class="cifra__valor" id="k-extra"></strong>
+                    <span class="cifra__detalle">por fuera del plan</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <div class="bloque__cabeza">
+                <h2>Lo que más te acerca a tu meta</h2>
+                <button class="enlace" data-ir="ysi">Probar combinaciones</button>
+            </div>
+            <div class="sugerencias" id="i-sugerencias"></div>
+        </section>
+    </section>
+
+    <!-- ============ MI CAMINO ============ -->
+    <section id="vista-camino" class="vista" hidden>
+        <div class="banda">
+            <h1>Mi camino</h1>
+            <p class="bajada">Los perfiles son los que la Universidad publica para tu programa. Escoge uno y mira qué tanto te falta.</p>
+        </div>
+
+        <section class="bloque">
+            <h2>Qué tanto cubres de cada perfil</h2>
+            <div class="perfiles" id="chips-perfil" role="radiogroup" aria-label="Perfil meta"></div>
+        </section>
+
+        <div class="dos-columnas">
+            <section class="bloque">
+                <h2 id="titulo-radar">Tus competencias</h2>
+                <div class="grafica grafica--radar"><canvas id="g-radar" aria-label="Competencias frente al perfil"></canvas></div>
+            </section>
+            <section class="bloque">
+                <h2>Dónde te falta</h2>
+                <ul class="brechas" id="lista-brechas"></ul>
+            </section>
+        </div>
+
+        <section class="bloque">
+            <h2>Qué tomar para cerrar esas brechas</h2>
+            <p class="ayuda">Ordenado por lo que más te acerca a este perfil. El porcentaje es cuánto del perfil cubrirías si lo apruebas. En las electivas se supone una nota de 4.0.</p>
+            <div id="lista-recomendaciones" class="lista"></div>
+        </section>
+
+        <section class="bloque">
+            <h2>Lo que te falta del plan</h2>
+            <div id="pendientes" class="semestres"></div>
+        </section>
+    </section>
+
+    <!-- ============ ¿Y SI…? ============ -->
+    <section id="vista-ysi" class="vista" hidden>
+        <div class="banda">
+            <h1>¿Y si…?</h1>
+            <p class="bajada">Marca lo que estás pensando tomar y mira cómo cambiaría tu afinidad con cada perfil antes de matricularte.</p>
+        </div>
+
+        <section class="bloque">
+            <div id="opciones-sim"></div>
+        </section>
+
+        <div class="barra-sim">
+            <span id="sim-nota">Escoge al menos una opción.</span>
+            <button class="boton" id="btn-simular" disabled>Ver cómo cambiaría</button>
+        </div>
+
+        <section class="bloque" id="caja-sim" hidden>
+            <h2>Así quedarías</h2>
+            <p class="ayuda" id="sim-aviso"></p>
+            <div id="resultado-sim" class="comparacion"></div>
+        </section>
+    </section>
+
+    <!-- ============ ARTICULACIÓN ============ -->
+    <section id="vista-articulacion" class="vista" hidden>
+        <div class="banda">
+            <h1>Paso a Ingeniería de Sistemas</h1>
+            <p class="bajada" id="art-aviso"></p>
+        </div>
+
+        <div class="cifras cifras--tres">
+            <div class="cifra">
+                <span class="cifra__etiqueta">Créditos que ya tendrías</span>
+                <strong class="cifra__valor" id="art-creditos"></strong>
+                <span class="cifra__detalle" id="art-creditos-detalle"></span>
+            </div>
+            <div class="cifra">
+                <span class="cifra__etiqueta">Materias que coinciden</span>
+                <strong class="cifra__valor" id="art-coinciden"></strong>
+                <span class="cifra__detalle">entre los dos planes</span>
+            </div>
+            <div class="cifra">
+                <span class="cifra__etiqueta">Materias que te faltarían</span>
+                <strong class="cifra__valor" id="art-faltan"></strong>
+                <span class="cifra__detalle" id="art-faltan-detalle"></span>
+            </div>
+        </div>
+
+        <section class="bloque">
+            <h2>Materias que coinciden</h2>
+            <div class="tabla-envoltura">
+                <table class="tabla" id="tabla-coincidencias">
+                    <thead><tr><th>Tu materia</th><th>En la Ingeniería</th><th class="num">Sem.</th><th class="num">Créd.</th><th>Coincidencia</th><th>¿Aprobada?</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <h2>Lo que te faltaría</h2>
+            <div class="semestres" id="lista-faltantes"></div>
+        </section>
+    </section>
+
+    <!-- ============ EXPLORAR ============ -->
+    <section id="vista-explorar" class="vista" hidden>
+        <div class="banda">
+            <h1>Explorar la oferta</h1>
+            <p class="bajada">Los planes de estudio de pregrado, tecnología y técnico laboral, sacados de los PDF que publica la Universidad.</p>
+        </div>
+
+        <div class="cifras" id="oferta-cifras"></div>
+
+
+        <section class="bloque">
+            <h2>Programas</h2>
+            <div class="filtros">
+                <label>Facultad <select id="f-facultad"><option value="">Todas</option></select></label>
+                <label>Nivel <select id="f-nivel"><option value="">Todos</option></select></label>
+            </div>
+            <div class="tabla-envoltura">
+                <table class="tabla" id="tabla-programas">
+                    <thead><tr><th>Programa</th><th>Facultad</th><th>Nivel</th><th>Sede</th><th class="num">Sem.</th><th class="num">Créd.</th><th class="num">Electivas sin nombre</th><th></th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <dialog id="dlg-plan">
+            <div class="dialogo">
+                <div class="dialogo__cabeza">
+                    <h2 id="dlg-titulo"></h2>
+                    <button class="enlace" id="dlg-cerrar">Cerrar</button>
+                </div>
+                <p class="ayuda" id="dlg-detalle"></p>
+                <div id="dlg-niveles" class="semestres"></div>
+            </div>
+        </dialog>
+    </section>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section id="vista-como" class="vista" hidden>
+        <div class="banda">
+            <h1>Cómo funciona</h1>
+        </div>
+        <div class="texto">
+            <p>Cada asignatura, electiva, curso o certificación desarrolla ciertas competencias. Cada perfil profesional pide ciertas competencias. Si se cruza eso con el historial del estudiante, se puede saber dónde está, qué le falta y qué le conviene tomar.</p>
+            <h2>Las tres reglas</h2>
+            <ol>
+                <li><strong>Dominio de una competencia.</strong> Cada materia aprobada suma <em>nivel de aporte (1 a 3) × nota / 5</em>. Doce puntos son el 100 %, que equivale a cuatro materias centrales en esa competencia aprobadas con 5.0. Solo cuenta el mejor intento.</li>
+                <li><strong>Afinidad con un perfil.</strong> Por cada competencia que pide el perfil se mira qué parte del nivel pedido ya tienes, sin pasar del 100 %, y se promedia según su importancia.</li>
+                <li><strong>Recomendaciones.</strong> Se simula que apruebas cada opción disponible y se ordenan según cuánto sube tu afinidad con el perfil que escogiste.</li>
+            </ol>
+            <h2>De dónde salen los datos</h2>
+            <ul>
+                <li><strong>Planes de estudio:</strong> reales, extraídos de los PDF de 37 programas de pregrado, tecnología y técnico laboral publicados en la página de la Universidad.</li>
+                <li><strong>Perfiles:</strong> los perfiles ocupacionales que publica cada programa.</li>
+                <li><strong>Competencias de cada materia:</strong> una propuesta inicial que habría que validar con los docentes.</li>
+                <li><strong>Estudiantes:</strong> inventados. No se usaron datos reales porque son datos personales protegidos por la Ley 1581 de 2012.</li>
+            </ul>
+            <h2>Lo que todavía no hace</h2>
+            <ul>
+                <li>No tiene en cuenta prerrequisitos entre materias.</li>
+                <li>Los pesos y niveles no están calibrados con egresados reales.</li>
+                <li>La afinidad mide la formación recibida, no la vocación. Sirve para conversar con un docente, no para decidir por el estudiante.</li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer class="pie">
+    <span class="marca marca--pie">trayecta<span>.</span></span>
+    <span>Prototipo de Keisy Machado para la Unidad de Estrategia del Dato y Analítica</span>
+</footer>
+
+<script src="vendor/chart.umd.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

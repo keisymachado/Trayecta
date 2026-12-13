@@ -1,0 +1,46 @@
+﻿oportunidad_id,oportunidad,tipo,creditos,nivel_minimo,programas,fuente
+EL01,Analítica de datos con Python,Electiva,2,4,IS-MED|TDS-MED,catálogo propuesto
+EL02,Inteligencia de negocios con Power BI,Electiva,2,4,IS-MED|TDS-MED,catálogo propuesto
+EL03,Machine learning aplicado,Electiva,2,7,IS-MED,catálogo propuesto
+EL04,Desarrollo web full stack,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+EL05,Desarrollo de aplicaciones móviles,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+EL06,DevOps e integración continua,Electiva,2,3,IS-MED|TDS-MED,catálogo propuesto
+EL07,Ciberseguridad,Electiva,2,4,IS-MED|TDS-MED,catálogo propuesto
+EL08,Computación en la nube,Electiva,2,4,IS-MED|TDS-MED,catálogo propuesto
+EL09,Pruebas automatizadas de software,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+EL10,Gestión ágil de proyectos,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+EL11,Experiencia de usuario UX/UI,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+EL12,Big data,Electiva,2,7,IS-MED,catálogo propuesto
+EL13,Análisis de negocio y requerimientos,Electiva,2,2,IS-MED|TDS-MED,catálogo propuesto
+CC01,Excel avanzado para análisis,Curso complementario,0,1,IS-MED|TDS-MED|PS-MED,catálogo propuesto
+CC02,Git y GitHub,Curso complementario,0,1,IS-MED|TDS-MED,catálogo propuesto
+CC03,Fundamentos de Scrum,Curso complementario,0,2,IS-MED|TDS-MED,catálogo propuesto
+CC04,Administración de Linux,Curso complementario,0,2,IS-MED|TDS-MED,catálogo propuesto
+CC05,Inglés técnico oral y escrito,Curso complementario,0,2,IS-MED|TDS-MED|PS-MED,catálogo propuesto
+CE01,Oracle Database SQL Certified Associate,Certificación,0,3,IS-MED|TDS-MED,certificación de la industria
+CE02,Microsoft PL-300 Power BI Data Analyst,Certificación,0,4,IS-MED|TDS-MED,certificación de la industria
+CE03,AWS Certified Cloud Practitioner,Certificación,0,4,IS-MED|TDS-MED,certificación de la industria
+CE04,ISTQB Certified Tester Foundation Level,Certificación,0,3,IS-MED|TDS-MED,certificación de la industria
+CE05,Cisco CCNA,Certificación,0,5,IS-MED|TDS-MED,certificación de la industria
+CE06,Google Data Analytics Certificate,Certificación,0,3,IS-MED|TDS-MED,certificación de la industria
+CE07,Python Institute PCEP,Certificación,0,2,IS-MED|TDS-MED,certificación de la industria
+CE08,CompTIA Security+,Certificación,0,6,IS-MED|TDS-MED,certificación de la industria
+CE09,Professional Scrum Master I,Certificación,0,4,IS-MED|TDS-MED,certificación de la industria
+CE10,Microsoft Azure AI Fundamentals AI-900,Certificación,0,5,IS-MED|TDS-MED,certificación de la industria
+CE11,IIBA Entry Certificate in Business Analysis,Certificación,0,3,IS-MED|TDS-MED,certificación de la industria
+EP01,Psicología forense y peritaje,Electiva,2,4,PS-MED,catálogo propuesto
+EP02,Selección y gestión del talento humano,Electiva,2,4,PS-MED,catálogo propuesto
+EP03,Intervención en crisis,Electiva,2,4,PS-MED,catálogo propuesto
+EP04,Neuropsicología infantil y dificultades del aprendizaje,Electiva,2,5,PS-MED,catálogo propuesto
+EP05,Comportamiento organizacional y del consumidor,Electiva,2,5,PS-MED,catálogo propuesto
+EP06,Análisis de datos en psicología,Electiva,2,4,PS-MED,catálogo propuesto
+EP07,Victimología,Electiva,2,5,PS-MED,catálogo propuesto
+EP08,Terapia cognitivo-conductual,Electiva,2,6,PS-MED,catálogo propuesto
+EP09,Orientación vocacional y escolar,Electiva,2,4,PS-MED,catálogo propuesto
+EP10,Seguridad y salud en el trabajo,Electiva,2,6,PS-MED,catálogo propuesto
+EP11,Psicología del deporte,Electiva,2,4,PS-MED,catálogo propuesto
+EP12,Psicología y familia,Electiva,2,4,PS-MED,catálogo propuesto
+CP01,Primeros auxilios psicológicos,Curso complementario,0,1,PS-MED,catálogo propuesto
+CP02,Mediación y resolución de conflictos,Curso complementario,0,2,PS-MED,catálogo propuesto
+CP03,Lengua de señas colombiana,Curso complementario,0,1,PS-MED,catálogo propuesto
+EP13,Psicología criminal,Electiva,2,4,PS-MED,catálogo propuesto

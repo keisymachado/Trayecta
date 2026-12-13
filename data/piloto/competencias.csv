@@ -1,0 +1,24 @@
+competencia_id,nombre,grupo,descripcion
+C01,Programación y algoritmia,Desarrollo,Diseñar algoritmos y escribir programas que los implementan
+C02,Matemáticas y ciencias básicas,Fundamentos,Modelar problemas con matemáticas y física
+C03,Estadística y análisis de datos,Datos,Analizar datos e interpretar resultados con rigor estadístico
+C04,Bases de datos y SQL,Datos,Modelar consultar y administrar datos estructurados
+C05,Ingeniería y arquitectura de software,Desarrollo,Diseñar sistemas mantenibles y escalables
+C06,Calidad y pruebas de software,Desarrollo,Verificar y validar que el software cumple lo esperado
+C07,Infraestructura redes y nube,Infraestructura,Administrar hardware redes sistemas operativos y servicios en la nube
+C08,Seguridad de la información,Infraestructura,Proteger la información y los sistemas
+C09,Inteligencia artificial,Datos,Construir modelos que aprenden de los datos
+C10,Gestión de proyectos y de TI,Gestión,Planear dirigir y evaluar proyectos y recursos tecnológicos
+C11,Investigación e innovación,Gestión,Formular proyectos de investigación y de innovación
+C12,Comunicación ética e inglés,Transversal,Comunicar en español e inglés y actuar con criterio ético
+C13,Desarrollo web y móvil,Desarrollo,Construir aplicaciones web y móviles
+C14,Visualización e inteligencia de negocios,Datos,Convertir datos en indicadores y tableros para decidir
+C15,Análisis de requerimientos,Gestión,Entender la necesidad del usuario y convertirla en requisitos
+C16,Teorías y escuelas psicológicas,Psicología,Conocer las corrientes de la psicología y su base epistemológica
+C17,Procesos psicológicos y bases biológicas,Psicología,Comprender los procesos mentales y su base neurológica
+C18,Evaluación y diagnóstico psicológico,Psicología,Aplicar e interpretar pruebas y elaborar diagnósticos
+C19,Intervención clínica y de la salud,Psicología,Intervenir problemáticas de salud mental en individuos
+C20,Intervención psicosocial y comunitaria,Psicología,Trabajar con grupos y comunidades en contextos sociales
+C21,Psicología organizacional y talento humano,Psicología,Gestionar personas y bienestar en las organizaciones
+C22,Psicología educativa y desarrollo humano,Psicología,Acompañar el aprendizaje y el desarrollo a lo largo de la vida
+C23,Psicología jurídica y forense,Psicología,Aportar la mirada psicológica en procesos legales

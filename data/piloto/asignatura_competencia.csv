@@ -1,0 +1,161 @@
+asignatura_id,competencia_id,nivel,razon
+IS-MED-01-01,C02,3,Base matemática del programa
+IS-MED-01-02,C01,3,Primer curso de programación
+IS-MED-01-03,C10,1,Panorama de la profesión y sus áreas
+IS-MED-01-03,C05,1,Panorama de la profesión y sus áreas
+IS-MED-01-04,C12,1,Inglés de nivel básico
+IS-MED-01-05,C11,2,Formulación de ideas y proyectos de innovación
+IS-MED-01-05,C10,1,Nociones de gestión de un emprendimiento
+IS-MED-02-01,C02,3,Matemática central del programa
+IS-MED-02-01,C09,1,Vectores y matrices son la base de la inteligencia artificial
+IS-MED-02-02,C02,3,Matemática central del programa
+IS-MED-02-03,C11,2,Introducción a la investigación
+IS-MED-02-04,C07,3,Administración de sistemas operativos
+IS-MED-02-05,C12,1,Inglés de nivel básico
+IS-MED-02-06,C12,1,Formación humanística y ética
+IS-MED-03-01,C02,2,Física de base para ingeniería
+IS-MED-03-02,C02,3,Matemática central del programa
+IS-MED-03-03,C01,3,Programación en varios lenguajes
+IS-MED-03-04,C07,2,Hardware y arquitectura del computador
+IS-MED-03-05,C12,1,Inglés de nivel intermedio
+IS-MED-04-01,C02,2,Física de base para ingeniería
+IS-MED-04-02,C02,2,Modelado matemático
+IS-MED-04-03,C01,3,Estructuras de datos y algoritmos
+IS-MED-04-04,C07,3,Redes y telecomunicaciones
+IS-MED-04-04,C08,1,Fundamentos de seguridad en redes
+IS-MED-04-05,C12,1,Inglés de nivel intermedio
+IS-MED-05-01,C02,1,Física complementaria
+IS-MED-05-02,C02,2,Matemática avanzada
+IS-MED-05-03,C04,3,Modelo relacional y SQL
+IS-MED-05-04,C10,2,Evaluación económica de proyectos
+IS-MED-05-05,C11,2,Métodos de investigación cuantitativa
+IS-MED-05-05,C03,1,Uso de datos en la investigación
+IS-MED-05-06,C12,1,Formación humanística
+IS-MED-06-01,C03,3,Estadística descriptiva
+IS-MED-06-01,C14,1,Resumir y presentar datos
+IS-MED-06-02,C02,2,Matemática para computación
+IS-MED-06-02,C01,1,Lógica y estructuras discretas para programar
+IS-MED-06-03,C04,3,Bases de datos avanzadas
+IS-MED-06-04,C05,3,Diseño de la arquitectura de sistemas
+IS-MED-06-04,C07,1,Infraestructura que soporta los sistemas
+IS-MED-06-05,C08,2,Control y auditoría de la información
+IS-MED-06-05,C10,1,Control de la gestión de TI
+IS-MED-06-06,C11,2,Métodos de investigación cualitativa
+IS-MED-06-06,C15,1,Entrevistas y observación para entender usuarios
+IS-MED-07-01,C03,3,Estadística inferencial
+IS-MED-07-01,C02,1,Probabilidad
+IS-MED-07-02,C05,3,Proceso de ingeniería de software
+IS-MED-07-02,C15,2,Levantamiento y gestión de requisitos
+IS-MED-07-02,C10,1,Planeación del desarrollo
+IS-MED-07-03,C01,2,Programación orientada a objetos
+IS-MED-07-03,C05,2,Diseño orientado a objetos
+IS-MED-07-04,C10,3,Gerencia y estrategia de TI
+IS-MED-07-05,C12,2,Ética profesional
+IS-MED-08-01,C06,3,Verificación y pruebas de software
+IS-MED-08-01,C05,1,Calidad en el proceso de desarrollo
+IS-MED-08-02,C09,3,Inteligencia artificial
+IS-MED-08-02,C03,1,Análisis de datos para modelos
+IS-MED-08-03,C12,2,Marco legal de la informática
+IS-MED-08-03,C08,1,Protección de datos y delitos informáticos
+IS-MED-08-04,C12,1,Formación humanística
+IS-MED-09-01,C03,3,Analítica de datos
+IS-MED-09-01,C14,2,Presentación de resultados para decidir
+IS-MED-09-01,C09,1,Modelos analíticos
+IS-MED-09-02,C11,3,Proyecto de investigación
+IS-MED-09-04,C10,1,Experiencia de trabajo real
+IS-MED-09-04,C12,1,Experiencia de trabajo real
+IS-MED-10-01,C11,3,Proyecto de investigación
+IS-MED-10-03,C10,1,Experiencia de trabajo real
+IS-MED-10-03,C12,1,Experiencia de trabajo real
+TDS-MED-01-01,C12,1,Inglés de nivel básico
+TDS-MED-01-02,C02,3,Base matemática
+TDS-MED-01-03,C03,2,Estadística básica
+TDS-MED-01-04,C01,3,Primer curso de programación
+TDS-MED-02-01,C12,1,Inglés de nivel básico
+TDS-MED-02-03,C01,3,Programación en varios lenguajes
+TDS-MED-02-04,C04,3,Modelo relacional y SQL
+TDS-MED-02-05,C01,2,Lógica aplicada a la programación
+TDS-MED-02-05,C02,1,Razonamiento lógico
+TDS-MED-03-01,C12,1,Inglés de nivel intermedio
+TDS-MED-03-02,C02,3,Matemática central
+TDS-MED-03-03,C06,3,Verificación y pruebas de software
+TDS-MED-03-04,C15,3,Gestión de requerimientos
+TDS-MED-03-05,C13,2,Proyecto de una aplicación completa
+TDS-MED-03-05,C05,1,Integración de las partes del software
+TDS-MED-03-05,C01,1,Programación aplicada
+TDS-MED-04-01,C12,1,Formación humanística
+TDS-MED-04-02,C05,2,Ciclo de vida y herramientas de desarrollo
+TDS-MED-04-02,C06,1,Integración continua y pruebas en el ciclo
+TDS-MED-04-02,C10,1,Organización del trabajo de desarrollo
+TDS-MED-04-03,C04,3,Bases de datos avanzadas
+TDS-MED-04-04,C13,1,Experiencia de desarrollo en empresa
+TDS-MED-04-04,C12,1,Experiencia de trabajo real
+TDS-MED-04-05,C13,2,Actualización en tecnologías web y móviles (supuesto: el folleto nombra el énfasis en aplicaciones web y móviles)
+TDS-MED-05-01,C05,3,Proceso de ingeniería de software
+TDS-MED-05-01,C15,1,Requisitos dentro del proceso
+TDS-MED-05-02,C11,2,Innovación tecnológica
+TDS-MED-05-04,C13,1,Experiencia de desarrollo en empresa
+TDS-MED-05-04,C10,1,Experiencia de trabajo real
+TDS-MED-05-05,C13,2,Actualización en tecnologías web y móviles (mismo supuesto)
+TDS-MED-06-01,C11,2,Investigación desarrollo e innovación
+TDS-MED-06-02,C05,3,Arquitectura de software
+TDS-MED-06-03,C05,2,Mantenimiento y evolución del software
+TDS-MED-06-03,C06,1,Pruebas de regresión al mantener
+TDS-MED-06-04,C13,1,Experiencia de desarrollo en empresa
+TDS-MED-06-04,C12,1,Experiencia de trabajo real
+PS-MED-01-01,C12,1,Formación humanista y ética institucional
+PS-MED-01-02,C16,3,Base histórica y epistemológica de la disciplina
+PS-MED-01-03,C17,3,"Percepción, memoria, atención y otros procesos básicos"
+PS-MED-01-04,C17,2,Base biológica del comportamiento
+PS-MED-01-05,C20,1,Técnicas para trabajar con grupos
+PS-MED-01-06,C12,1,Contexto social y cultural del comportamiento
+PS-MED-01-07,C03,1,Herramientas digitales básicas
+PS-MED-02-01,C16,2,Escuela psicoanalítica
+PS-MED-02-02,C22,2,Desarrollo humano a lo largo de la vida
+PS-MED-02-03,C16,2,Escuela cognitiva
+PS-MED-02-03,C17,1,Modelos de procesamiento mental
+PS-MED-02-04,C17,2,Relación entre cerebro y conducta
+PS-MED-02-04,C18,1,Introduce la valoración neuropsicológica
+PS-MED-02-05,C18,2,Bases de la evaluación psicológica
+PS-MED-02-06,C20,1,Dinámicas de grupo
+PS-MED-02-06,C21,1,Aplica a equipos de trabajo
+PS-MED-02-07,C03,3,Curso central de estadística
+PS-MED-02-08,C12,1,Formación humanista
+PS-MED-03-01,C16,2,Escuela dinámica
+PS-MED-03-02,C16,2,Escuela humanista
+PS-MED-03-03,C18,2,Construcción y uso de pruebas
+PS-MED-03-03,C03,2,Usa estadística aplicada
+PS-MED-03-04,C20,2,Curso central de psicología social
+PS-MED-03-04,C21,1,Aplica a contextos laborales
+PS-MED-03-05,C11,2,Proceso de investigación
+PS-MED-03-06,C22,1,Desarrollo humano y formación socio-política
+PS-MED-04-01,C18,2,Evaluación neuropsicológica aplicada
+PS-MED-04-01,C17,1,Profundiza en funciones cerebrales
+PS-MED-04-02,C16,1,Teorías de la personalidad
+PS-MED-04-02,C18,1,Evaluación de la personalidad
+PS-MED-04-03,C18,1,Tamizaje en salud mental
+PS-MED-04-04,C11,2,Métodos de investigación
+PS-MED-04-04,C03,1,Análisis cuantitativo
+PS-MED-04-06,C12,2,Ética
+PS-MED-04-07,C12,1,Inglés
+PS-MED-05-01,C19,1,Curso central de psicopatología
+PS-MED-05-01,C18,1,Criterios diagnósticos
+PS-MED-05-01,C23,1,Base para el peritaje
+PS-MED-05-02,C19,1,Psicología de la salud
+PS-MED-05-03,C18,1,Pruebas objetivas
+PS-MED-05-04,C18,1,Pruebas proyectivas
+PS-MED-05-05,C23,2,Curso central de psicología jurídica
+PS-MED-05-06,C22,2,Curso central de psicología educativa
+PS-MED-05-07,C12,1,Inglés
+PS-MED-06-01,C19,2,Curso central de psicología clínica
+PS-MED-06-02,C21,2,Curso central de psicología organizacional
+PS-MED-06-03,C12,2,Ética profesional
+PS-MED-06-04,C18,1,Diagnóstico psicosocial
+PS-MED-06-05,C12,1,Inglés
+PS-MED-07-01,C12,1,Práctica: el campo depende del sitio que escoja el estudiante
+PS-MED-07-02,C20,2,Metodologías de intervención comunitaria
+PS-MED-07-03,C11,2,Investigación cualitativa
+PS-MED-08-01,C12,1,Práctica: el campo depende del sitio que escoja el estudiante
+PS-MED-08-02,C11,2,Trabajo de grado
+PS-MED-09-01,C12,1,Práctica: el campo depende del sitio que escoja el estudiante
+PS-MED-09-02,C11,3,Trabajo de grado

@@ -1,0 +1,16 @@
+origen_id,destino_id,tipo,nota
+TDS-MED-01-02,IS-MED-01-01,mismo nombre,Álgebra y Trigonometría en los dos planes
+TDS-MED-01-04,IS-MED-01-02,mismo nombre,Algorítmica y Lógica de Programación en los dos planes
+TDS-MED-02-03,IS-MED-03-03,mismo nombre,Lenguajes de Programación en los dos planes
+TDS-MED-03-02,IS-MED-02-02,mismo nombre,Cálculo Diferencial en los dos planes
+TDS-MED-03-03,IS-MED-08-01,mismo nombre,Verificación y Validación de Software en los dos planes
+TDS-MED-05-01,IS-MED-07-02,mismo nombre,Ingeniería de Software en los dos planes
+TDS-MED-01-01,IS-MED-01-04,mismo nivel de inglés,A1 en los dos planes
+TDS-MED-02-01,IS-MED-02-05,mismo nivel de inglés,A2 en los dos planes
+TDS-MED-03-01,IS-MED-03-05,mismo nivel de inglés,B1-1 en los dos planes
+TDS-MED-02-04,IS-MED-05-03,nombre parecido,Bases de Datos frente a Bases de Datos I
+TDS-MED-04-03,IS-MED-06-03,contenido parecido (por validar),Seminario de Actualización en Bases de Datos frente a Bases de Datos II
+TDS-MED-01-03,IS-MED-06-01,contenido parecido (por validar),Estadística I frente a Estadística Descriptiva
+TDS-MED-06-02,IS-MED-06-04,contenido parecido (por validar),Arquitectura del Software frente a Arquitectura de Sistemas
+TDS-MED-04-01,IS-MED-02-06,contenido parecido (por validar),Formación Socio Humanística frente a Contexto Amigoniano y Humanismo
+TDS-MED-06-01,IS-MED-01-05,contenido parecido (por validar),Investigación Desarrollo e Innovación frente a Innovación y Emprendimiento

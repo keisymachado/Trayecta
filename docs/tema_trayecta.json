@@ -1,0 +1,177 @@
+{
+ "name": "Trayecta v2",
+ "dataColors": [
+  "#04688A",
+  "#EF7A0B",
+  "#F6B73C",
+  "#2E9C8F",
+  "#7FB8CC",
+  "#B8522A",
+  "#5C6F7A",
+  "#E6A8A0",
+  "#1F3B4D",
+  "#C9D6A3"
+ ],
+ "foreground": "#1B2A33",
+ "foregroundNeutralSecondary": "#5C6F7A",
+ "foregroundNeutralTertiary": "#8A9AA3",
+ "background": "#FFFFFF",
+ "backgroundLight": "#FAF6EF",
+ "backgroundNeutral": "#F2E9DC",
+ "tableAccent": "#04688A",
+ "good": "#2E9C8F",
+ "neutral": "#F6B73C",
+ "bad": "#B8522A",
+ "maximum": "#04688A",
+ "center": "#F6B73C",
+ "minimum": "#FDEBD3",
+ "textClasses": {
+  "title": {
+   "fontFace": "Segoe UI Bold",
+   "fontSize": 14,
+   "color": "#1B2A33"
+  },
+  "header": {
+   "fontFace": "Segoe UI Semibold",
+   "fontSize": 12,
+   "color": "#1B2A33"
+  },
+  "label": {
+   "fontFace": "Segoe UI",
+   "fontSize": 10,
+   "color": "#1B2A33"
+  },
+  "callout": {
+   "fontFace": "Segoe UI Black",
+   "fontSize": 30,
+   "color": "#04688A"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#1B2A33"
+       }
+      },
+      "radius": 16,
+      "width": 2
+     }
+    ],
+    "dropShadow": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#1B2A33"
+       }
+      },
+      "position": "Outer",
+      "preset": "Custom",
+      "shadowSpread": 0,
+      "shadowBlur": 0,
+      "angle": 45,
+      "shadowDistance": 5,
+      "transparency": 0
+     }
+    ],
+    "padding": [
+     {
+      "top": 12,
+      "bottom": 12,
+      "left": 14,
+      "right": 14
+     }
+    ],
+    "visualHeader": [
+     {
+      "show": true
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#FAF6EF"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#FAF6EF"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "tableEx": {
+   "*": {
+    "columnHeaders": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": "#04688A"
+       }
+      },
+      "bold": true,
+      "fontSize": 11
+     }
+    ],
+    "values": [
+     {
+      "backColorPrimary": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "backColorSecondary": {
+       "solid": {
+        "color": "#FDF4E7"
+       }
+      }
+     }
+    ],
+    "grid": [
+     {
+      "gridHorizontal": true,
+      "gridHorizontalColor": {
+       "solid": {
+        "color": "#EFE6D8"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+.git
+.claude
+.idea
+.vscode
+backend/target
+data/fuentes
+datos_python
+docs
+**/__pycache__
+_*.cmd
+_*.txt
